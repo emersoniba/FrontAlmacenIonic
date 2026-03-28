@@ -1,3 +1,4 @@
 export const environment = {
-  production: true
+  production: true,
+  apiUrl: 'http://tu-dominio.com/api', // Cambia por tu URL en producción
 };
